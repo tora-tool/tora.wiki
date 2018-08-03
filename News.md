@@ -1,3 +1,19 @@
+### 2018-07-28
+* SQL Indentation
+
+### 2018-06-09
+* Qt version 5.11, Query model fixes, Gitub bug fixed #93, Rollback/Commit button fixes
+
+### 2017-10-24
+* Fix explain plan for
+
+### 2017-10-19
+* Fix display preferences
+* Fix Scroll top explain plan when fetched
+
+### 2017-10-17: 
+* Query graph fixes
+
 ### TOra 3.0.59 (May 8 2016)
 * Clipboard fixes
 * Explain fixes
